@@ -18,8 +18,8 @@ AI agents forget everything between chats. You re-explain context, decisions get
 | Piece | Status |
 |---|---|
 | Core engine (ledger, SQLite search, offline embeddings, redaction, MCP server) | Available on `main` |
-| Codex plugin with skills | Available (build from source) |
-| One-command installer + memory hooks + release downloads | In progress, milestone M1 |
+| Codex plugin with skills | Available since v0.1.0 |
+| One-command installer, memory hooks, release downloads | Available since v0.1.0 |
 | Claude Code plugin | Planned, M2 |
 | Editions (your own branding, skills, and redaction patterns) | Planned, M3 |
 | Smarter capture (people, commitments, initiatives) | Planned, M4 |

@@ -4,16 +4,17 @@
 - macOS (Apple Silicon today; Intel, Windows, and Linux are on the [[Roadmap]])
 - Codex, either inside the ChatGPT desktop app or as the `codex` CLI
 
-## Install (coming with the first release)
-The one-command installer is being finished in milestone M1:
+## Install
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/michaelwclark/genomes_agentic_knowledge_escrow/main/install.sh | sh
 ```
 
-It will download a verified release, register the plugin with Codex, set up the memory hooks, and run a self-test. It ends with one manual step: approve the hooks in Codex (see [[Hooks]]).
+It downloads a checksum-verified release, registers the plugin with Codex, sets up the memory hooks, and runs a self-test. It ends with one manual step: approve the hooks in Codex (see [[Hooks]]).
 
-## Build from source (today)
+To upgrade, add `| sh -s -- --upgrade`. To uninstall, add `| sh -s -- --uninstall`; append `--purge-data` to also delete your memories.
+
+## Build from source
 Requires Node 22.22 or newer.
 
 ```sh

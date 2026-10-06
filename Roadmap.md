@@ -4,12 +4,12 @@ Tracked in [Issues](https://github.com/michaelwclark/genomes_agentic_knowledge_e
 
 ## M1: Public core + Codex installer
 - [x] Public core with privacy and secret-scan gates ([#1](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/1))
-- [ ] Release downloads with checksums ([#2](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/2))
-- [ ] One-command install, upgrade, and uninstall ([#3](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/3))
-- [ ] Memory hooks for Codex ([#4](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/4))
+- [x] Release downloads with checksums ([#2](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/2))
+- [x] One-command install, upgrade, and uninstall ([#3](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/3))
+- [x] Memory hooks for Codex ([#4](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/4))
 - [ ] Verify the hook approval experience in the CLI and the ChatGPT app ([#5](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/5))
 - [ ] Documentation ([#6](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/6))
-- [ ] Launcher fallbacks ([#7](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/7))
+- [x] Launcher fallbacks ([#7](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/7))
 
 ## M2: Claude Code plugin
 - [ ] Plugin manifest, hooks, skills, installer support ([#8](https://github.com/michaelwclark/genomes_agentic_knowledge_escrow/issues/8))
